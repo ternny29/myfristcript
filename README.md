@@ -4,3 +4,7 @@ submittion is due by friday
 
 this is the third assignment for this class 
 
+i am on the red branch my hair is red 
+
+ternn's hair is red 
+
